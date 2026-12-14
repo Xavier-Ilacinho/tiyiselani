@@ -1,0 +1,16 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+preparar.log
+android/.gradle/
+android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+_tmp_fontes/
